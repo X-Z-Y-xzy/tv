@@ -1,14 +1,7 @@
 {
-  "name": "eta 仓库",
-  "logo": "",
+  "name": "eta 多仓",
   "urls": [
-    {
-      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/api.json",
-      "name": "eta 直播(txt)"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/api_m3u.json",
-      "name": "eta 直播(m3u)"
-    }
+    { "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tvbox.json", "name": "eta 直播(txt)" },
+    { "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tvbox_m3u.json", "name": "eta 直播(m3u)" }
   ]
 }
