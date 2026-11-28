@@ -1,0 +1,41 @@
+{
+  "name": "eta-live",
+  "wallpaper": "",
+  "logo": "",
+  "spider": "",
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "lives": [
+    {
+      "name": "央视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/cctv3.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "卫视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/satellite3.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "地方",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/local3.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    }
+  ]
+}
