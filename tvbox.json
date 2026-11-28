@@ -1,0 +1,29 @@
+{
+  "name": "tv",
+  "wallpaper": "",
+  "logo": "",
+  "spider": "",
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "lives": [
+    {
+      "name": "电信",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/dianxin.txt",
+      "playerType": 1,
+      "epg": "http://epg.cdn.loc.cc",
+      "timeout": 15,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "移动",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/yidong.txt",
+      "playerType": 1,
+      "epg": "http://epg.cdn.loc.cc",
+      "timeout": 15,
+      "ua": "okhttp/3.12.0"
+    }
+  ]
+}
