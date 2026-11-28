@@ -1,33 +1,26 @@
 # tv
 
-电视直播源，分两套：**电信网** 与 **移动网**。两套都按 `频道名,地址` 的 TXT 格式，M3U 同名。
+电视直播源，两套，文件名就是网络：
 
-## 目录
+| 文件 | 用在哪 |
+|---|---|
+| `dianxin.txt` / `dianxin.m3u` | 电信（江西电信家宽实测可用） |
+| `yidong.txt` / `yidong.m3u` | 移动（本地云平台，含江西当地频道） |
+| `tvbox.json` | TVBox/OK影视 接口，直播里自动出「电信 / 移动」两组 |
+| `epg.xml` | 备用节目单（官方 EPG 用 http://epg.cdn.loc.cc） |
 
-| 目录 | 适用网络 | 说明 |
-|---|---|---|
-| `dianxin/` | 中国电信家宽（江西实测） | 央视 17 个 + 卫视 43 + 卡通 16 + 电影 3，共 132 条，每条都有实测 |
-| `yidong/` | 中国移动网络 / 移动 IPTV | 来自你给的原始 IPTV.txt，去重后每台最多 2 条，共 380 条 |
+## 填法
 
-## 链接
+接口：`https://fastly.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tvbox.json`
+直播源：`https://fastly.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/dianxin.txt`（或 yidong.txt）
+EPG：`http://epg.cdn.loc.cc`
 
-- 电信 TXT：`https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/dianxin/tv.txt`
-- 电信 M3U：`https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/dianxin/tv.m3u`
-- 移动 TXT：`https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/yidong/tv.txt`
-- 移动 M3U：`https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/yidong/tv.m3u`
-- EPG：`https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml`
+镜像：`https://gcore.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/` 或
+`https://gh-proxy.com/https://raw.githubusercontent.com/X-Z-Y-xzy/tv/main/`
 
-镜像（jsdelivr 抽风时用，把 `https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main` 换成下面之一）：
-- `https://fastly.jsdelivr.net/gh/X-Z-Y-xzy/tv@main`
-- `https://ghproxy.net/https://raw.githubusercontent.com/X-Z-Y-xzy/tv/main`
-- `https://gh-proxy.com/https://raw.githubusercontent.com/X-Z-Y-xzy/tv/main`
+## 内容
 
-## 用法
+- 电信：130 条 / 71 台 —— 央视 24（CCTV-1~17 全 + 5+ + CGTN + CCTV+）、卫视 42、卡通 16、电影 3、江西本地（江西卫视）
+- 移动：226 条 / 11 组 —— 央视、纪实、卫视高清、江西当地（含江西都市）、购物、咪咕、少儿、电影、剧场、港澳台、其他
 
-OK影视 / DIYP / 影视仓：直播源处填上面的 TXT 或 M3U；EPG 填 `epg.xml`。
-
-## 说明
-
-- 电信套只保留在江西电信家宽下实测能播的源，已剔除需要 IPTV 专网的地址。
-- 移动套保留原始列表里各台的线路（多为 `*.chinamobile.com`、`39.134.x`、`2409:8087` 移动 IPTV 节点），在移动网络下使用。
-- 江西都市等省内地面频道不在公网，两套里都没有。
+江西都市等省内地面频道只在运营商 IPTV 内网，公网 CDN 需要签名，暂未收录。
