@@ -1,0 +1,153 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+https://iptv.catvod.com/catvod.php?id=bjws
+#EXTINF:-1 tvg-id="539726" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="539703" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+https://iptv.catvod.com/catvod.php?id=tjws
+#EXTINF:-1 tvg-id="539703" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 tvg-id="539790" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+https://iptv.catvod.com/catvod.php?id=cqws
+#EXTINF:-1 tvg-id="539790" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://116.237.170.51:7788/738910914
+#EXTINF:-1 tvg-id="539695" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+https://iptv.catvod.com/catvod.php?id=hbws
+#EXTINF:-1 tvg-id="539695" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://61.136.172.236:9901/tsfile/live/0117_1.m3u8
+#EXTINF:-1 tvg-id="539843" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+https://iptv.catvod.com/catvod.php?id=sxiws
+#EXTINF:-1 tvg-id="539839" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+https://iptv.catvod.com/catvod.php?id=nmws
+#EXTINF:-1 tvg-id="539777" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+https://iptv.catvod.com/catvod.php?id=lnws
+#EXTINF:-1 tvg-id="539777" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://61.136.172.236:9901/tsfile/live/0121_1.m3u8
+#EXTINF:-1 tvg-id="539864" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+https://iptv.catvod.com/catvod.php?id=jlws
+#EXTINF:-1 tvg-id="539864" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://61.136.172.236:9901/tsfile/live/0116_1.m3u8
+#EXTINF:-1 tvg-id="539850" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+https://iptv.catvod.com/catvod.php?id=hljws
+#EXTINF:-1 tvg-id="539850" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://61.136.172.236:9901/tsfile/live/0143_1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江苏卫视4K" group-title="卫视频道",江苏卫视4K
+http://8.138.7.223/tv/jsws4k.php
+#EXTINF:-1 tvg-id="539834" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://173.208.212.130:8181/1080p/jsws.m3u8
+#EXTINF:-1 tvg-id="539834" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://173.208.212.130:8181/720p/jsws.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+#EXTINF:-1 tvg-id="539700" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+#EXTINF:-1 tvg-id="539701" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+https://iptv.catvod.com/catvod.php?id=ahws
+#EXTINF:-1 tvg-id="539701" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://61.136.172.236:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539876" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+https://iptv.catvod.com/catvod.php?id=jxws
+#EXTINF:-1 tvg-id="539876" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://116.237.170.51:7788/783847495
+#EXTINF:-1 tvg-id="539740" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+https://iptv.catvod.com/catvod.php?id=sdws
+#EXTINF:-1 tvg-id="539740" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
+#EXTINF:-1 tvg-id="539838" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+https://iptv.catvod.com/catvod.php?id=hnws
+#EXTINF:-1 tvg-id="539838" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539692" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+https://iptv.catvod.com/catvod.php?id=hubws
+#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+https://iptv.catvod.com/catvod.php?id=hunws
+#EXTINF:-1 tvg-id="539731" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+https://iptv.catvod.com/catvod.php?id=gdws
+#EXTINF:-1 tvg-id="539712" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://173.208.212.130:8181/720p/gdws.m3u8
+#EXTINF:-1 tvg-id="539698" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
+#EXTINF:-1 tvg-id="539698" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
+#EXTINF:-1 tvg-id="539659" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+https://iptv.catvod.com/catvod.php?id=hinws
+#EXTINF:-1 tvg-id="539659" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://116.237.170.51:7788/947472502
+#EXTINF:-1 tvg-id="539826" tvg-name="四川卫视" group-title="卫视频道",四川卫视
+https://iptv.catvod.com/catvod.php?id=scws
+#EXTINF:-1 tvg-id="539814" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+https://iptv.catvod.com/catvod.php?id=gzws
+#EXTINF:-1 tvg-id="539814" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://61.136.172.236:9901/tsfile/live/0120_1.m3u8
+#EXTINF:-1 tvg-id="539641" tvg-name="云南卫视" group-title="卫视频道",云南卫视
+https://iptv.catvod.com/catvod.php?id=ynws
+#EXTINF:-1 tvg-id="539728" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+https://iptv.catvod.com/catvod.php?id=xzws
+#EXTINF:-1 tvg-id="539697" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+https://iptv.catvod.com/catvod.php?id=sxws
+#EXTINF:-1 tvg-id="539697" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://116.237.170.51:7788/738910838
+#EXTINF:-1 tvg-id="539851" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+https://iptv.catvod.com/catvod.php?id=gsws
+#EXTINF:-1 tvg-id="539730" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+https://iptv.catvod.com/catvod.php?id=qhws
+#EXTINF:-1 tvg-id="539730" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539644" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+https://iptv.catvod.com/catvod.php?id=nxws
+#EXTINF:-1 tvg-id="539644" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://116.237.170.51:7788/738910535
+#EXTINF:-1 tvg-id="539831" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+https://iptv.catvod.com/catvod.php?id=xjws
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视4K" group-title="卫视频道",东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-id="539743" tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+https://iptv.catvod.com/catvod.php?id=btws
+#EXTINF:-1 tvg-id="539752" tvg-name="延边卫视" group-title="卫视频道",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 tvg-id="539632" tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+https://iptv.catvod.com/catvod.php?id=ssws
+#EXTINF:-1 tvg-id="" tvg-name="香港卫视" group-title="卫视频道",香港卫视
+https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
+#EXTINF:-1 tvg-id="539717" tvg-name="东南卫视" group-title="卫视频道",东南卫视
+https://iptv.catvod.com/catvod.php?id=dnws
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视4K" group-title="卫视频道",东方卫视4K
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 tvg-id="539830" tvg-name="海峡卫视" group-title="卫视频道",海峡卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/haixiaws/50/20230724/index.m3u8?msisdn=2026112810025511f87c9e254b4f0fa986a06e5af8be91&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261128100255&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=171.8.79.254&SecurityKey=20261128100255&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=cf300e321cbcaddb8b5d1f6e44e3b31c
+#EXTINF:-1 tvg-id="539856" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+https://iptv.catvod.com/catvod.php?id=szws
+#EXTINF:-1 tvg-id="539830" tvg-name="海峡卫视" group-title="卫视频道",海峡卫视
+https://168.sryze.cc/163189/hxws
+#EXTINF:-1 tvg-id="539752" tvg-name="延边卫视" group-title="卫视频道",延边卫视
+https://srs.iyb983.cn:443/video/CYS/index.m3u8
+#EXTINF:-1 tvg-id="539699" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 tvg-id="539699" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+https://epg.pw/stream/6aec3ea636542c53729b5c9dd290864ab04d4a69d2b9cb7864a9898779915898.m3u8
+#EXTINF:-1 tvg-id="539824" tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+https://iptv.catvod.com/catvod.php?id=xmws
+#EXTINF:-1 tvg-id="" tvg-name="香港卫视" group-title="卫视频道",香港卫视
+https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+#EXTINF:-1 tvg-id="539632" tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+http://116.237.170.51:7788/961023778
+#EXTINF:-1 tvg-id="539743" tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
+http://116.237.170.51:7788/956923145
+#EXTINF:-1 tvg-id="539677" tvg-name="南方卫视" group-title="卫视频道",南方卫视
+http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-id="544268" tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+http://175.24.134.198:1234/608917627
+#EXTINF:-1 tvg-id="539677" tvg-name="南方卫视" group-title="卫视频道",南方卫视
+http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-id="" tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://8.138.7.223/【公众号：榴芒电视】/农林卫视.m3u8
+#EXTINF:-1 tvg-id="544268" tvg-name="大湾区卫视" group-title="卫视频道",大湾区卫视
+http://8.138.7.223/tv/dwq.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="农林卫视" group-title="卫视频道",农林卫视
+http://113.98.11.46:3000/956904896
+#EXTINF:-1 tvg-id="539824" tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="539856" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://173.208.212.130:8181/720p/szws.m3u8
