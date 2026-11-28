@@ -6,16 +6,19 @@
   "sites": [],
   "parses": [],
   "flags": [],
+  "rules": [],
   "lives": [
     {
-      "name": "央视频道",
+      "name": "央视·卫视·地方",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tv.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tv.txt",
       "playerType": 1,
       "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
       "logo": "",
+      "ua": "okhttp/3.12.0",
       "timeout": 15,
-      "ua": "okhttp/3.12.0"
+      "origin": "",
+      "referer": ""
     }
   ]
 }
