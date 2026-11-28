@@ -6,19 +6,36 @@
   "sites": [],
   "parses": [],
   "flags": [],
-  "rules": [],
   "lives": [
     {
-      "name": "央视·卫视·地方",
+      "name": "央视",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tv.txt",
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/cctv.m3u",
       "playerType": 1,
       "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
       "logo": "",
-      "ua": "okhttp/3.12.0",
       "timeout": 15,
-      "origin": "",
-      "referer": ""
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "卫视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/satellite.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 15,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "地方",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/local.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 15,
+      "ua": "okhttp/3.12.0"
     }
   ]
 }
