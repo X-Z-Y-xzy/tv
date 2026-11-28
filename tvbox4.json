@@ -1,0 +1,111 @@
+{
+  "name": "eta-live",
+  "wallpaper": "",
+  "logo": "",
+  "spider": "",
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "lives": [
+    {
+      "name": "央视频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/cctv4.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "卫视频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/satellite4.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "港澳台",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_2.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "体育频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_3.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "电影频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_4.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "少儿频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_5.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "纪录频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_6.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "教育频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_7.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "地方频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_8.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    },
+    {
+      "name": "外语/国际",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/g_9.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 12,
+      "ua": "okhttp/3.12.0"
+    }
+  ]
+}
