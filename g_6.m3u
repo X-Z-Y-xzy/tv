@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" group-title="纪录频道",RTDoc-Русский（俄语纪录）
+https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+#EXTINF:-1 tvg-id="583728" group-title="纪录频道",发现之旅
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=202611281002522ff617bfa57148548a44fb7ace6b34d1&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261128100252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=171.8.79.254&SecurityKey=20261128100252&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2ab741db28c4b680f37af7037e13c5c4
+#EXTINF:-1 tvg-id="" group-title="纪录频道",之江纪录
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-id="" group-title="纪录频道",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 tvg-id="583728" group-title="纪录频道",发现之旅
+http://xch819.cn:7788/624878970
+#EXTINF:-1 tvg-id="583701" group-title="纪录频道",世界地理
+http://173.208.212.130:8181/720p/sjdl.m3u8
