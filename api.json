@@ -1,0 +1,21 @@
+{
+  "name": "eta-live",
+  "wallpaper": "",
+  "logo": "",
+  "spider": "",
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "lives": [
+    {
+      "name": "央视频道",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/tv.m3u",
+      "playerType": 1,
+      "epg": "https://cdn.jsdelivr.net/gh/X-Z-Y-xzy/tv@main/epg.xml",
+      "logo": "",
+      "timeout": 15,
+      "ua": "okhttp/3.12.0"
+    }
+  ]
+}
