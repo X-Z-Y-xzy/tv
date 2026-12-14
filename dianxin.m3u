@@ -255,19 +255,3 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8
 #EXTINF:-1 tvg-name="都市剧场" group-title="电影频道",都市剧场
 https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="江西本地",江西卫视
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv1.m3u8?source=pc&t=179720228929162&token=ad7b2460c5993dbb71adfbafa635201e&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西都市" group-title="江西本地",江西都市
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv2.m3u8?source=pc&t=179720229015892&token=ed854bc6d0135ad4d4e2bc4e18f0d4c0&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西经济生活" group-title="江西本地",江西经济生活
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv3_hd.m3u8?source=pc&t=179720229153426&token=a9c7e21331baf350c678b5fadee4ef77&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西公共农业" group-title="江西本地",江西公共农业
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv5.m3u8?source=pc&t=179720229271794&token=a779b801dd106b4b25779e5828825e92&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西少儿" group-title="江西本地",江西少儿
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv6.m3u8?source=pc&t=179720229240083&token=11e050bd2e2aef414ae1fd941efcab59&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西新闻" group-title="江西本地",江西新闻
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv7.m3u8?source=pc&t=179720229468305&token=6695fa5174802e82b1dc854f31232702&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西移动电视" group-title="江西本地",江西移动电视
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv8.m3u8?source=pc&t=179720229515477&token=a4dbbcb2c5d097a313154c5f3a4200bc&uuid=2b13a2b4cfd0
-#EXTINF:-1 tvg-name="江西陶瓷" group-title="江西本地",江西陶瓷
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_taoci.m3u8?source=pc&t=179720229640207&token=a385264e0264702e15d8777bdfe68a6e&uuid=2b13a2b4cfd0
