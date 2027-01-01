@@ -131,7 +131,10 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 美亚电影,https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8
 都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 [江西本地],#genre#
-江西都市,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv2.m3u8?source=pc&t=179876916398833&token=c35f87518b416d01cf0629cc78a48ff7&uuid=2b13a2b4cfd0
-江西经济生活,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv3_hd.m3u8?source=pc&t=179876916551082&token=67679858c3e32ff75cb1d63a9f500750&uuid=2b13a2b4cfd0
-江西少儿,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv6.m3u8?source=pc&t=179876918164494&token=8d771d34914b265b77de5e3103604f6b&uuid=2b13a2b4cfd0
-江西陶瓷,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_taoci.m3u8?source=pc&t=179876921623055&token=54017c253eb616fa05d7fae323f92950&uuid=2b13a2b4cfd0
+江西卫视,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv1.m3u8?source=pc&t=179879687386094&token=d180d019bd48ad77a63b723385c47b24&uuid=2b13a2b4cfd0
+江西都市,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv2.m3u8?source=pc&t=179879687353418&token=22124ac5fb84510b0f5ce4c6e7a5175f&uuid=2b13a2b4cfd0
+江西经济生活,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv3_hd.m3u8?source=pc&t=179879687422043&token=dec3698b3c0e86d7a550a7626f7eb554&uuid=2b13a2b4cfd0
+江西公共农业,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv5.m3u8?source=pc&t=179879687597481&token=cf3dd06b50b5b6705799a925b576735b&uuid=2b13a2b4cfd0
+江西少儿,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv6.m3u8?source=pc&t=179879687620121&token=9ae30eaa677c62f980f16f2b56b8213d&uuid=2b13a2b4cfd0
+江西新闻,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv7.m3u8?source=pc&t=179879687848197&token=ebcd69402780fe9b6646d045c6f83dc8&uuid=2b13a2b4cfd0
+江西移动电视,https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv8.m3u8?source=pc&t=179879687946953&token=25d810518d6f1ca1f9477169a96341eb&uuid=2b13a2b4cfd0
