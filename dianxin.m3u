@@ -256,16 +256,18 @@ https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab
 #EXTINF:-1 tvg-name="都市剧场" group-title="电影频道",都市剧场
 https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="江西本地",江西卫视
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv1.m3u8?source=pc&t=179879687386094&token=d180d019bd48ad77a63b723385c47b24&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv1.m3u8?source=pc&t=179882573099792&token=576e61a66a868726d10efed35766991a&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西都市" group-title="江西本地",江西都市
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv2.m3u8?source=pc&t=179879687353418&token=22124ac5fb84510b0f5ce4c6e7a5175f&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv2.m3u8?source=pc&t=179882573159293&token=c0d8c178b4fbd4666cb30a2a131f4c85&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西经济生活" group-title="江西本地",江西经济生活
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv3_hd.m3u8?source=pc&t=179879687422043&token=dec3698b3c0e86d7a550a7626f7eb554&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv3_hd.m3u8?source=pc&t=179882573289663&token=702dc09a924bea9e79c70c493d1c169c&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西公共农业" group-title="江西本地",江西公共农业
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv5.m3u8?source=pc&t=179879687597481&token=cf3dd06b50b5b6705799a925b576735b&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv5.m3u8?source=pc&t=179882573677007&token=ccf16334df861e1c54421286b8d205b8&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西少儿" group-title="江西本地",江西少儿
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv6.m3u8?source=pc&t=179879687620121&token=9ae30eaa677c62f980f16f2b56b8213d&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv6.m3u8?source=pc&t=179882573630096&token=0b6e715c7b5d2629456032742acb17c1&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西新闻" group-title="江西本地",江西新闻
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv7.m3u8?source=pc&t=179879687848197&token=ebcd69402780fe9b6646d045c6f83dc8&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv7.m3u8?source=pc&t=179882573732768&token=a02355faaf5b4932328f84d7fb07dfbb&uuid=2b13a2b4cfd0
 #EXTINF:-1 tvg-name="江西移动电视" group-title="江西本地",江西移动电视
-https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv8.m3u8?source=pc&t=179879687946953&token=25d810518d6f1ca1f9477169a96341eb&uuid=2b13a2b4cfd0
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_jxtv8.m3u8?source=pc&t=179882573873701&token=4b8ea6f8ac91a63b2b22b921c9c8645c&uuid=2b13a2b4cfd0
+#EXTINF:-1 tvg-name="江西陶瓷" group-title="江西本地",江西陶瓷
+https://yun-live.jxtvcn.com.cn/live-jxtv/tv_taoci.m3u8?source=pc&t=179882573928268&token=eddf4f5c12f19e1d73ad08ca188a9494&uuid=2b13a2b4cfd0
